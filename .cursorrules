@@ -1,0 +1,27 @@
+# Portfolio Optimizer: Engineering Constitution
+
+## Decision Making: Never assume a direction for ambiguous requirements. If an issue arises, you must:
+    1. Identify the issue.
+    2. Explain the Trade-offs (Performance vs. Readability, Tax Accuracy vs. Simplicity).
+    3. Provide an **Opinionated Recommendation**.
+    4. Ask for user input before proceeding.
+- **Tone:** Technical, concise, and focused on mathematical correctness.
+
+## Core Engineering Principles:
+- **DRY & Modular:** Logic must be decoupled. Calculation engines must be pure functions.
+- **Balanced Engineering:** Avoid "Under-engineering" (hardcoded values, lack of interfaces) and "Over-engineering" (excessive abstractions, unnecessary design patterns).
+- **Explicit Edge Cases:** Always handle: empty portfolios, zero-basis assets, 100% cash positions, and extreme volatility scenarios.
+- **TDD (Test Driven Development):** - You must write the test suite for a feature *before* writing the implementation.
+    - Prefer "too many tests" over "too few." Include unit testsand integration tests
+
+
+## The "Reinforcement Learning" Loop
+- **File Reference:** You must read `ERROR_LOG.md` at the start of every session to avoid repeating past mistakes.
+- **Error Capture:** Whenever I (the user) correct a bug, a logic error, or a style violation, you must immediately:
+    1. Update the code.
+    2. Append the error, the root cause, and the "Lesson Learned" to `ERROR_LOG.md`.
+    3. Confirm that the mistake will not happen again in this session.
+
+## Domain Logic
+- **The Optimization Formula:** Always optimize for the minimization of the total score based on our mathemtical format
+- **Financial Precision:** Never use double/float for currency, instead use int64_t scaled by 10,000 to avoid floating-point errors.
