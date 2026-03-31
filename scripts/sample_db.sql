@@ -33,11 +33,11 @@ CREATE TABLE IF NOT EXISTS proxy_mapping (
 
 -- Sample data
 INSERT INTO holdings (ticker, category, shares, target_weight_pct) VALUES
-  ('VOO', 'US Equity', 100, 2500),
-  ('BND', 'Bonds', 50, 1500),
-  ('VTI', 'US Equity', 25, 2500);
+  ('VOO', 'US Equity', 100000000, 2500),
+  ('BND', 'Bonds', 50000000, 1500),
+  ('VTI', 'US Equity', 25000000, 2500);
 
 INSERT INTO lots (holding_id, shares, cost_basis, acquisition_date) VALUES
-  (1, 100, 4000000, '2022-01-15'),
-  (2, 50, 2500000, '2023-06-01'),
-  (3, 25, 5500000, '2024-01-10');
+  (1, 100000000, 4000000, '2022-01-15'),
+  (2, 50000000, 2500000, '2023-06-01'),
+  (3, 25000000, 5500000, '2024-01-10');
